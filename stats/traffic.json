@@ -1,11 +1,11 @@
 {
   "repository": "shkabara2007/anenji-bms-monitor",
-  "updated_at_utc": "2026-12-14T04:59:15+00:00",
+  "updated_at_utc": "2026-12-14T22:23:39+00:00",
   "rolling_14_days": {
     "views": 0,
     "unique_visitors": 0,
-    "clones": 191,
-    "unique_cloners": 91
+    "clones": 153,
+    "unique_cloners": 76
   },
   "repository_totals": {
     "stars": 0,
@@ -272,6 +272,18 @@
       "unique_visitors": 0,
       "clones": 3,
       "unique_cloners": 2
+    },
+    "2026-12-12": {
+      "views": 0,
+      "unique_visitors": 0,
+      "clones": 3,
+      "unique_cloners": 2
+    },
+    "2026-12-13": {
+      "views": 0,
+      "unique_visitors": 0,
+      "clones": 3,
+      "unique_cloners": 3
     }
   },
   "rolling_14_day_snapshots": {
@@ -470,8 +482,8 @@
     "2026-12-14": {
       "views": 0,
       "unique_visitors": 0,
-      "clones": 191,
-      "unique_cloners": 91
+      "clones": 153,
+      "unique_cloners": 76
     }
   },
   "popular_pages_snapshots": {
