@@ -1,19 +1,38 @@
 {
   "repository": "shkabara2007/anenji-bms-monitor",
-  "updated_at_utc": "2026-12-18T05:08:41+00:00",
+  "updated_at_utc": "2026-12-18T11:12:51+00:00",
   "rolling_14_days": {
-    "views": 0,
-    "unique_visitors": 0,
-    "clones": 169,
-    "unique_cloners": 80
+    "views": 2,
+    "unique_visitors": 1,
+    "clones": 196,
+    "unique_cloners": 88
   },
   "repository_totals": {
     "stars": 0,
     "forks": 0,
     "watchers": 0
   },
-  "popular_pages_last_14_days": [],
-  "referring_sites_last_14_days": [],
+  "popular_pages_last_14_days": [
+    {
+      "path": "/shkabara2007/anenji-bms-monitor",
+      "title": "Overview",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/shkabara2007/anenji-bms-monitor/blob/main/README_RU.md",
+      "title": "/blob/main/README_RU.md",
+      "count": 1,
+      "uniques": 1
+    }
+  ],
+  "referring_sites_last_14_days": [
+    {
+      "referrer": "github.com",
+      "count": 1,
+      "uniques": 1
+    }
+  ],
   "daily": {
     "2026-10-30": {
       "views": 0,
@@ -302,6 +321,12 @@
       "unique_visitors": 0,
       "clones": 24,
       "unique_cloners": 11
+    },
+    "2026-12-17": {
+      "views": 2,
+      "unique_visitors": 1,
+      "clones": 31,
+      "unique_cloners": 14
     }
   },
   "rolling_14_day_snapshots": {
@@ -522,10 +547,10 @@
       "unique_cloners": 80
     },
     "2026-12-18": {
-      "views": 0,
-      "unique_visitors": 0,
-      "clones": 169,
-      "unique_cloners": 80
+      "views": 2,
+      "unique_visitors": 1,
+      "clones": 196,
+      "unique_cloners": 88
     }
   },
   "popular_pages_snapshots": {
@@ -663,7 +688,20 @@
     "2026-12-15": [],
     "2026-12-16": [],
     "2026-12-17": [],
-    "2026-12-18": []
+    "2026-12-18": [
+      {
+        "path": "/shkabara2007/anenji-bms-monitor",
+        "title": "Overview",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/shkabara2007/anenji-bms-monitor/blob/main/README_RU.md",
+        "title": "/blob/main/README_RU.md",
+        "count": 1,
+        "uniques": 1
+      }
+    ]
   },
   "referrer_snapshots": {
     "2026-11-12": [],
@@ -786,6 +824,12 @@
     "2026-12-15": [],
     "2026-12-16": [],
     "2026-12-17": [],
-    "2026-12-18": []
+    "2026-12-18": [
+      {
+        "referrer": "github.com",
+        "count": 1,
+        "uniques": 1
+      }
+    ]
   }
 }
