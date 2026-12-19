@@ -1,11 +1,11 @@
 {
   "repository": "shkabara2007/anenji-bms-monitor",
-  "updated_at_utc": "2026-12-19T00:23:07+00:00",
+  "updated_at_utc": "2026-12-19T06:07:04+00:00",
   "rolling_14_days": {
-    "views": 2,
-    "unique_visitors": 1,
-    "clones": 196,
-    "unique_cloners": 88
+    "views": 5,
+    "unique_visitors": 2,
+    "clones": 197,
+    "unique_cloners": 80
   },
   "repository_totals": {
     "stars": 0,
@@ -20,8 +20,26 @@
       "uniques": 1
     },
     {
+      "path": "/shkabara2007/anenji-bms-monitor/blob/main/README.md",
+      "title": "/blob/main/README.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
       "path": "/shkabara2007/anenji-bms-monitor/blob/main/README_RU.md",
       "title": "/blob/main/README_RU.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/shkabara2007/anenji-bms-monitor/blob/main/anenji_ble_direct.py",
+      "title": "/blob/main/anenji_ble_direct.py",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/shkabara2007/anenji-bms-monitor/blob/main/battery_gui_v8_13.py",
+      "title": "/blob/main/battery_gui_v8_13.py",
       "count": 1,
       "uniques": 1
     }
@@ -327,6 +345,12 @@
       "unique_visitors": 1,
       "clones": 31,
       "unique_cloners": 14
+    },
+    "2026-12-18": {
+      "views": 3,
+      "unique_visitors": 1,
+      "clones": 23,
+      "unique_cloners": 7
     }
   },
   "rolling_14_day_snapshots": {
@@ -553,10 +577,10 @@
       "unique_cloners": 88
     },
     "2026-12-19": {
-      "views": 2,
-      "unique_visitors": 1,
-      "clones": 196,
-      "unique_cloners": 88
+      "views": 5,
+      "unique_visitors": 2,
+      "clones": 197,
+      "unique_cloners": 80
     }
   },
   "popular_pages_snapshots": {
@@ -716,8 +740,26 @@
         "uniques": 1
       },
       {
+        "path": "/shkabara2007/anenji-bms-monitor/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
         "path": "/shkabara2007/anenji-bms-monitor/blob/main/README_RU.md",
         "title": "/blob/main/README_RU.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/shkabara2007/anenji-bms-monitor/blob/main/anenji_ble_direct.py",
+        "title": "/blob/main/anenji_ble_direct.py",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/shkabara2007/anenji-bms-monitor/blob/main/battery_gui_v8_13.py",
+        "title": "/blob/main/battery_gui_v8_13.py",
         "count": 1,
         "uniques": 1
       }
