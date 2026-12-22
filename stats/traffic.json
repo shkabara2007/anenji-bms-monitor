@@ -1,11 +1,11 @@
 {
   "repository": "shkabara2007/anenji-bms-monitor",
-  "updated_at_utc": "2026-12-22T03:51:56+00:00",
+  "updated_at_utc": "2026-12-22T11:26:15+00:00",
   "rolling_14_days": {
-    "views": 5,
-    "unique_visitors": 2,
-    "clones": 258,
-    "unique_cloners": 92
+    "views": 6,
+    "unique_visitors": 3,
+    "clones": 287,
+    "unique_cloners": 101
   },
   "repository_totals": {
     "stars": 0,
@@ -16,8 +16,8 @@
     {
       "path": "/shkabara2007/anenji-bms-monitor",
       "title": "Overview",
-      "count": 1,
-      "uniques": 1
+      "count": 2,
+      "uniques": 2
     },
     {
       "path": "/shkabara2007/anenji-bms-monitor/blob/main/README.md",
@@ -363,6 +363,12 @@
       "unique_visitors": 0,
       "clones": 59,
       "unique_cloners": 23
+    },
+    "2026-12-21": {
+      "views": 1,
+      "unique_visitors": 1,
+      "clones": 42,
+      "unique_cloners": 19
     }
   },
   "rolling_14_day_snapshots": {
@@ -607,10 +613,10 @@
       "unique_cloners": 92
     },
     "2026-12-22": {
-      "views": 5,
-      "unique_visitors": 2,
-      "clones": 258,
-      "unique_cloners": 92
+      "views": 6,
+      "unique_visitors": 3,
+      "clones": 287,
+      "unique_cloners": 101
     }
   },
   "popular_pages_snapshots": {
@@ -862,8 +868,8 @@
       {
         "path": "/shkabara2007/anenji-bms-monitor",
         "title": "Overview",
-        "count": 1,
-        "uniques": 1
+        "count": 2,
+        "uniques": 2
       },
       {
         "path": "/shkabara2007/anenji-bms-monitor/blob/main/README.md",
