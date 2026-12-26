@@ -1,6 +1,6 @@
 {
   "repository": "shkabara2007/anenji-bms-monitor",
-  "updated_at_utc": "2026-12-25T22:47:09+00:00",
+  "updated_at_utc": "2026-12-26T02:55:52+00:00",
   "rolling_14_days": {
     "views": 6,
     "unique_visitors": 3,
@@ -653,6 +653,12 @@
       "unique_visitors": 3,
       "clones": 338,
       "unique_cloners": 119
+    },
+    "2026-12-26": {
+      "views": 6,
+      "unique_visitors": 3,
+      "clones": 338,
+      "unique_cloners": 119
     }
   },
   "popular_pages_snapshots": {
@@ -1027,6 +1033,38 @@
         "count": 1,
         "uniques": 1
       }
+    ],
+    "2026-12-26": [
+      {
+        "path": "/shkabara2007/anenji-bms-monitor",
+        "title": "Overview",
+        "count": 2,
+        "uniques": 2
+      },
+      {
+        "path": "/shkabara2007/anenji-bms-monitor/blob/main/README.md",
+        "title": "/blob/main/README.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/shkabara2007/anenji-bms-monitor/blob/main/README_RU.md",
+        "title": "/blob/main/README_RU.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/shkabara2007/anenji-bms-monitor/blob/main/anenji_ble_direct.py",
+        "title": "/blob/main/anenji_ble_direct.py",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/shkabara2007/anenji-bms-monitor/blob/main/battery_gui_v8_13.py",
+        "title": "/blob/main/battery_gui_v8_13.py",
+        "count": 1,
+        "uniques": 1
+      }
     ]
   },
   "referrer_snapshots": {
@@ -1200,6 +1238,13 @@
       }
     ],
     "2026-12-25": [
+      {
+        "referrer": "github.com",
+        "count": 1,
+        "uniques": 1
+      }
+    ],
+    "2026-12-26": [
       {
         "referrer": "github.com",
         "count": 1,
