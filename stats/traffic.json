@@ -1,11 +1,11 @@
 {
   "repository": "shkabara2007/anenji-bms-monitor",
-  "updated_at_utc": "2026-12-27T07:06:06+00:00",
+  "updated_at_utc": "2026-12-27T14:27:47+00:00",
   "rolling_14_days": {
-    "views": 8,
+    "views": 9,
     "unique_visitors": 3,
-    "clones": 379,
-    "unique_cloners": 134
+    "clones": 418,
+    "unique_cloners": 149
   },
   "repository_totals": {
     "stars": 0,
@@ -16,7 +16,7 @@
     {
       "path": "/shkabara2007/anenji-bms-monitor",
       "title": "Overview",
-      "count": 3,
+      "count": 4,
       "uniques": 2
     },
     {
@@ -47,7 +47,7 @@
   "referring_sites_last_14_days": [
     {
       "referrer": "github.com",
-      "count": 2,
+      "count": 3,
       "uniques": 1
     }
   ],
@@ -393,6 +393,12 @@
       "unique_visitors": 1,
       "clones": 44,
       "unique_cloners": 22
+    },
+    "2026-12-26": {
+      "views": 1,
+      "unique_visitors": 1,
+      "clones": 42,
+      "unique_cloners": 20
     }
   },
   "rolling_14_day_snapshots": {
@@ -667,10 +673,10 @@
       "unique_cloners": 134
     },
     "2026-12-27": {
-      "views": 8,
+      "views": 9,
       "unique_visitors": 3,
-      "clones": 379,
-      "unique_cloners": 134
+      "clones": 418,
+      "unique_cloners": 149
     }
   },
   "popular_pages_snapshots": {
@@ -1082,7 +1088,7 @@
       {
         "path": "/shkabara2007/anenji-bms-monitor",
         "title": "Overview",
-        "count": 3,
+        "count": 4,
         "uniques": 2
       },
       {
@@ -1298,7 +1304,7 @@
     "2026-12-27": [
       {
         "referrer": "github.com",
-        "count": 2,
+        "count": 3,
         "uniques": 1
       }
     ]
