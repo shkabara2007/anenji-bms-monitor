@@ -1,11 +1,11 @@
 {
   "repository": "shkabara2007/anenji-bms-monitor",
-  "updated_at_utc": "2027-01-01T03:44:54+00:00",
+  "updated_at_utc": "2027-01-01T12:40:33+00:00",
   "rolling_14_days": {
-    "views": 9,
+    "views": 7,
     "unique_visitors": 3,
-    "clones": 476,
-    "unique_cloners": 157
+    "clones": 467,
+    "unique_cloners": 151
   },
   "repository_totals": {
     "stars": 0,
@@ -16,18 +16,18 @@
     {
       "path": "/shkabara2007/anenji-bms-monitor",
       "title": "Overview",
-      "count": 4,
+      "count": 3,
       "uniques": 2
-    },
-    {
-      "path": "/shkabara2007/anenji-bms-monitor/blob/main/README_RU.md",
-      "title": "/blob/main/README_RU.md",
-      "count": 2,
-      "uniques": 1
     },
     {
       "path": "/shkabara2007/anenji-bms-monitor/blob/main/README.md",
       "title": "/blob/main/README.md",
+      "count": 1,
+      "uniques": 1
+    },
+    {
+      "path": "/shkabara2007/anenji-bms-monitor/blob/main/README_RU.md",
+      "title": "/blob/main/README_RU.md",
       "count": 1,
       "uniques": 1
     },
@@ -47,7 +47,7 @@
   "referring_sites_last_14_days": [
     {
       "referrer": "github.com",
-      "count": 3,
+      "count": 2,
       "uniques": 1
     }
   ],
@@ -423,6 +423,12 @@
       "unique_visitors": 0,
       "clones": 22,
       "unique_cloners": 9
+    },
+    "2026-12-31": {
+      "views": 0,
+      "unique_visitors": 0,
+      "clones": 22,
+      "unique_cloners": 8
     }
   },
   "rolling_14_day_snapshots": {
@@ -727,10 +733,10 @@
       "unique_cloners": 157
     },
     "2027-01-01": {
-      "views": 9,
+      "views": 7,
       "unique_visitors": 3,
-      "clones": 476,
-      "unique_cloners": 157
+      "clones": 467,
+      "unique_cloners": 151
     }
   },
   "popular_pages_snapshots": {
@@ -1302,18 +1308,18 @@
       {
         "path": "/shkabara2007/anenji-bms-monitor",
         "title": "Overview",
-        "count": 4,
+        "count": 3,
         "uniques": 2
-      },
-      {
-        "path": "/shkabara2007/anenji-bms-monitor/blob/main/README_RU.md",
-        "title": "/blob/main/README_RU.md",
-        "count": 2,
-        "uniques": 1
       },
       {
         "path": "/shkabara2007/anenji-bms-monitor/blob/main/README.md",
         "title": "/blob/main/README.md",
+        "count": 1,
+        "uniques": 1
+      },
+      {
+        "path": "/shkabara2007/anenji-bms-monitor/blob/main/README_RU.md",
+        "title": "/blob/main/README_RU.md",
         "count": 1,
         "uniques": 1
       },
@@ -1553,7 +1559,7 @@
     "2027-01-01": [
       {
         "referrer": "github.com",
-        "count": 3,
+        "count": 2,
         "uniques": 1
       }
     ]
